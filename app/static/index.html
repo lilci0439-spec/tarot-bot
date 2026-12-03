@@ -2462,7 +2462,7 @@ function onResult(m,b,w,g,el){
   if(m>=1){STAT.wins++;STAT.run++;if(STAT.run>STAT.maxrun)STAT.maxrun=STAT.run}else STAT.run=0;
   if(m>STAT.best)STAT.best=m;
   if(w>STAT.big)STAT.big=w;
-  if(g==='crash'&&m>=4)STAT.crash4++;
+  
   save();
   if(w>0&&m>=1.2&&el)flyCoins(el,Math.min(12,3+Math.floor(Math.log10(Math.max(1,w))*2.5)));
   if(m>=10&&w>b&&!$('#bw').classList.contains('on'))bigWin(w,m);
