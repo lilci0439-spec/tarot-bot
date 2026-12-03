@@ -3958,6 +3958,7 @@ document.addEventListener('pointerdown',e=>{
 hdr();payBal();ddR();setRank();liveR();renderInv();qRender();freeTick();psq();
 wDraw();bsInit();slInit();flInit();uiFx();
 $('#sr').textContent='';
+delete RF.crash;
 (function recover(){
   let add=PP;for(const g in RF)add+=RF[g];
   if(add>0){PP=0;RF={};setBal(balance+add);setTimeout(()=>toast(`Незавершённый раунд завершён: зачислено ${add} ${cn(14)}`),2300)}
